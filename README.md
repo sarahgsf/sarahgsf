@@ -1,6 +1,11 @@
+
+<div align="center">
+
 # 👩🏻‍💻 Sarah Gabriele Scandola Frossard
 
 ### Software Engineering Student | Developer in Progress | UI/UX Enthusiast
+
+</div>
 
 <p align="center">
   <strong>Building my skills, one project at a time. 🚀</strong>
@@ -53,6 +58,7 @@ I'm currently developing my skills through **academic projects, personal project
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="40" alt="Git">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" height="40" alt="GitHub">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="40" alt="VS Code">
+
 </div>
 
 ---
@@ -87,8 +93,9 @@ I'm currently developing my skills through **academic projects, personal project
 
 <div align="center">
 
+## Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=compact&bg_color=0D1117&title_color=F4A7C5&text_color=D8C5ED&hide_border=true&langs_count=8&custom_title=Minhas%20linguagens&cache_seconds=1800" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=donut&theme=default&hide_border=true" />
 
 </div>
 
