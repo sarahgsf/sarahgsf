@@ -98,6 +98,16 @@ I'm currently developing my skills through **academic projects, personal project
 
 ---
 
+
+<div align="center">
+
+## 💻 Linguagens mais utilizadas
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=compact&theme=dracula&hide_border=true" />
+
+</div>
+
+
 <p align="center">
   🌱 <strong>Learning</strong> → 🛠️ <strong>Building</strong> → 🚀 <strong>Growing</strong>
 </p>
