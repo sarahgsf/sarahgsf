@@ -85,6 +85,14 @@ I'm currently developing my skills through **academic projects, personal project
 
 ---
 
+<div align="center">
+
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=compact&bg_color=0D1117&title_color=F4A7C5&text_color=D8C5ED&hide_border=true&langs_count=8&custom_title=Minhas%20linguagens&cache_seconds=1800" />
+
+</div>
+
+
 ## 📬 Let's connect!
 
 <div align="center">
@@ -97,15 +105,6 @@ I'm currently developing my skills through **academic projects, personal project
 </div>
 
 ---
-
-
-<div align="center">
-
-## 💻 Linguagens mais utilizadas
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=compact&theme=dracula&hide_border=true" />
-
-</div>
 
 
 <p align="center">
