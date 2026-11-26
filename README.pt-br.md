@@ -1,6 +1,11 @@
-# 👩🏻‍💻 Sarah Frossard
+<div align="center">
+
+# 👩🏻‍💻 Sarah Gabriele Scandola Frossard
 
 ### Estudante de Engenharia de Software | Desenvolvedora em formação | Apaixonada por UI/UX
+
+</div>
+
 
 <p align="center">
   <strong>Construindo minhas habilidades, um projeto de cada vez. 🚀</strong>
@@ -84,6 +89,13 @@ Atualmente, estou desenvolvendo minhas habilidades por meio de **projetos acadê
 - 🇺🇸 **Inglês** — Intermediário
 
 ---
+<div align="center">
+
+## Linguagens mais utilizadas
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarahgsf&layout=donut&theme=default&hide_border=true" />
+
+</div>
 
 ## 📬 Vamos nos conectar?
 
